@@ -1,0 +1,224 @@
+@font-face {
+    font-family: "Roboto-Bold";
+    src: url('../fonts/Roboto-Bold.ttf');
+}
+@font-face {
+    font-family: "Roboto-Slim";
+    src: url('../fonts/Roboto-Regular.ttf');
+}
+
+:root{
+    --roboto-max: "Roboto-Bold";
+    --roboto-min: "Roboto-Slim";
+}
+
+body{
+    background:  hsl(235, 18%, 26%);
+    display: flex;
+    overflow-x: hidden;
+    justify-content: center;
+    font-family: "Roboto-Slim";
+    height: 90vh;
+    width: 100%;
+    flex-direction: column;
+    align-items: center;
+}
+.login-div{
+    background: white;
+    width: 60%;
+    border-radius: 10px;;
+    column-gap: 10px;
+    padding: 1rem 1rem 1rem;
+    height: 70%;
+    display: flex;
+}
+.login-form h1{
+    font-family: var(--roboto-max);
+    font-weight: 700;
+    color: hsl(235, 18%, 26%);
+}
+ul{
+    list-style: none;
+}
+.login-form{
+    width: 50%;
+    height: 100%;
+    padding: 1rem 1rem 1rem 1rem;
+}
+.login-div .login-image{
+    height: 100%;
+    width: 50%;
+}
+.login-image img{
+    height: 100%;
+    object-fit: cover;
+    border-radius: 10px;
+    width: 100%;
+}
+p{
+    font-size: 16px;
+}
+#email {
+    height: 30px;
+    width: 80%;
+    transition: 1s;
+    border-radius: 5px;
+    border: 1px solid hsl(0, 0%,58%);
+    padding: 5px;
+}
+.checklist{
+    margin: 1rem 0;
+    font-family: var(--roboto-min);
+    padding: 0;
+    font-size: 14px;
+}
+.checklist img{
+    height: 15px;
+}
+.email-label {
+    font-family: var(--roboto-min);
+    font-weight: 700; 
+    color:hsl(234, 29%, 20%);
+    font-size: 14px;
+}
+#email{
+    margin-bottom: 10px;
+    width: 100%;
+}
+#email:hover, #email:focus{
+    border: 1px solid;
+    border-color: hsl(234, 29%, 20%);
+}
+#email:focus{
+    border: 1px solid hsl(234, 29%, 20%) !important;
+    outline: none;
+}
+#email:hover::placeholder{
+    color: hsl(234, 29%, 20%);
+}
+.error-label{
+    position: absolute;
+    right: 0;
+    font-weight: bold;
+    font-size: 13px;
+    color: red;
+}
+#submit {
+    height: 40px;
+    background: hsl(235, 18%, 26%);
+    border: none;
+    border-radius: 5px;
+    width: 100%;
+    transition: 1s;
+    color: white;
+}
+.error{
+    background: #ffe1e1;
+    border-color: red !important;
+}
+.error::placeholder{
+    color: red !important;
+}
+.none{
+    display: none;
+}
+.block{
+    display: block;
+}
+#submit:focus{
+    background: hsl(234, 29%, 20%);
+}
+#submit:hover{
+    background: hsl(234, 29%, 20%);
+}
+.success{
+    width: 20%;
+    height: max-content;
+    padding: 40px 40px 40px 40px;
+    border-radius: 5%;
+    background: white;
+    }
+.success-button{
+    height: 40px;
+    width: 100%;
+    font-weight: bold;
+    border: none;
+    background: hsl(234, 29%, 20%);
+    color:white;
+    border-radius: 5px;
+}
+.success .title{
+    font-size: 35px;
+    text-align: left;
+    font-family: "Roboto-Bold";
+    color: hsl(234, 29%, 20%);
+}
+.success .message{
+    font-family:"Roboto-Regular";
+    font-size: 14px;
+}
+.success .message b{
+    color:hsl(234, 29%, 20%);
+}
+.success .icon{ 
+    margin-bottom: -10px;
+    height: 50px;
+}
+.mobile{
+    display:none;
+}
+
+@media screen and (max-width: 800px) {
+    .login-div{
+        height: fit-content;
+    }
+    .success{
+        width: 80%;
+    }
+}
+@media screen and (max-width: 500px) {
+    body{
+        padding: 0; 
+        height: 90vh;
+        width: 95%;
+        flex-direction: unset; 
+        align-items: start;
+    }
+
+    .login-div{
+        position: absolute;
+        top:0;
+        display: flex;
+        flex-direction: column-reverse;
+        height: 100vh;
+        background: white;
+        border-radius: 10px;
+        width: 100%;
+        margin: 0 auto;
+        padding: 0;
+    }
+    .login-form {
+        width: fit-content;
+    }
+    .login-image{
+        width: 100% !important;
+    }
+    .none{
+        display: none;
+    }
+    .block{
+        display: block;
+    }
+    .success{
+        width: 100%;
+        position: relative;
+        height: 100%;
+        padding: 3px auto;
+        border-radius: 0;
+    }
+    .success button{
+        position: absolute;
+        bottom: 5px;
+        width: 80%;
+    }
+}
